@@ -1,0 +1,168 @@
+
+ul{
+	background-color:#00001a;	
+}
+ul li{
+	
+	color:white;
+	display:inline-block;
+	padding:15px;
+	
+}
+ul li:hover{
+	background-color:yellow;	
+	color:blue;
+	padding-left:30px;
+	transition:0.8s;
+	
+}
+.dropdown{
+	display:none;
+	
+}
+ul li:hover .dropdown{
+	display:block;
+	position:absolute;
+	margin-left:-0.4cm;
+	margin-top:0.4cm;
+	
+}
+.dropdown ul{
+	margin:0;
+	padding:0;
+	
+}
+.dropdown ul li{
+	display:block;
+	
+}
+
+
+
+
+
+
+
+.dropdown1{
+	display:none;
+	
+}
+ul li:hover .dropdown1{
+	display:block;
+	position:absolute;
+	margin-left:-0.4cm;
+	margin-top:0.4cm;
+}
+.dropdown1 ul{
+	margin:0;
+	padding:0;
+	
+}
+.dropdown1 ul li{
+	display:block;
+}
+
+
+
+.dropdown2{
+	display:none;
+	
+}
+ul li:hover .dropdown2{
+	display:block;
+	position:absolute;
+	margin-left:-0.5cm;
+	margin-top:0.4cm;
+}
+.dropdown2 u2{
+	margin:0;
+	padding:0;
+	
+}
+.dropdown2 ul li{
+	display:block;
+}
+
+
+
+.dropdown3{
+	display:none;
+	
+}
+ul li:hover .dropdown3{
+	display:block;
+	position:absolute;
+	margin-left:-0.5cm;
+	margin-top:0.4cm;
+}
+.dropdown3 u2{
+	margin:0;
+	padding:0;
+	
+}
+.dropdown3 ul li{
+	display:block;
+}
+
+
+
+.dropdown4{
+	display:none;
+	
+}
+ul li:hover .dropdown4{
+	display:block;
+	position:absolute;
+	margin-left:-0.5cm;
+	margin-top:0.4cm;
+}
+.dropdown4 u2{
+	margin:0;
+	padding:0;
+	
+}
+.dropdown4 ul li{
+	display:block;
+}
+
+
+
+.dropdown5{
+	display:none;
+	
+}
+ul li:hover .dropdown5{
+	display:block;
+	position:absolute;
+	margin-left:-0.5cm;
+	margin-top:0.4cm;
+}
+.dropdown5 u2{
+	margin:0;
+	padding:0;
+	
+}
+.dropdown5 ul li{
+	display:block;
+}
+
+
+
+.dropdown6{
+	display:none;
+	
+}
+ul li:hover .dropdown6{
+	display:block;
+	position:absolute;
+	margin-left:-0.5cm;
+	margin-top:0.4cm;
+}
+.dropdown6 u2{
+	margin:0;
+	padding:0;
+	
+}
+.dropdown6 ul li{
+	display:block;
+}
